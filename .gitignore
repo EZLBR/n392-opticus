@@ -1,37 +1,47 @@
-# Dependencies and build output
-node_modules/
-dist/
-dist-ssr/
-build/
-
-# Environment variables
-.env
-.env.*
-
-# Editors and operating systems
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
-# Logs and caches
+# Logs
+logs
 *.log
-logs/
-.cache/
-
-# Temporary and presentation artifacts
-tmp/
-temp/
-work/
-outputs/
-captures/
-capture/
-screenshots/
-renders/
-backups/
-
-# Local package-manager files
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+build
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Variáveis de ambiente — somente os exemplos podem ser versionados
+.env
+.*.env
+.env.*
+*.env
+*.env.*
+**/.env
+**/.env.*
+**/*.env
+**/*.env.*
+!.env.example
+!**/.env.example
+
+# Bancos locais e arquivos auxiliares do SQLite
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite-journal
+*.db
+*.db-*
+*.db-journal
